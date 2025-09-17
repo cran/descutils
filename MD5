@@ -1,0 +1,16 @@
+8cf6579ccb73bd56a9867f845cffacbd *DESCRIPTION
+8614cee6b0a38480e406d0f1424177ba *NAMESPACE
+1edaf6382bda1b6f09310c855c154330 *R/desc_helpers.R
+8bbb6fd08b4929785593d48aaad488d4 *R/prettyCI.R
+32da614283217d2c9f2d55d60d26984c *R/prettyNumbers.R
+552600abe25efaae4e52b9c24b553795 *R/prettyPvalues.R
+53c928009694116db99403d403e8d051 *man/decimalplaces.Rd
+a244f496a8aaacbec70f5930daf19795 *man/difftime_years.Rd
+51e97e737acfaf691b7e6ece472a80b7 *man/digits2text.Rd
+9ae1a03da04f0d9312861546716874dd *man/formatC_mod.Rd
+bcb3434976a0c383964bd25c41abbaaf *man/formatIQR.Rd
+3e20a2d9195a11b17268377d936e5922 *man/makeEnglishList.Rd
+58af1cd5f0bba0e9a92ded69f123b2db *man/prettyCI.Rd
+0cb449f2fd5c67a6ad3ea2e5b90c0a9b *man/prettyNumbers.Rd
+c7d9637d6229d13870fedd42fe554709 *man/prettyPvalues.Rd
+cc9ea751c4d539c7af2fb0d76e6970f8 *man/wrapQuote.Rd
